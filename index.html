@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Link Personalizado</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #ffffff, #e0e0e0);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      position: relative;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .imagem-degrade {
+      position: absolute;
+      top: 0px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 460px;
+      height: 290px;
+      background-image: url('https://i.postimg.cc/GhLH9Qgf/Techmidia-Studio-fundo.jpg');
+      background-size: cover;
+      background-position: center;
+      border-radius: 0%;
+      opacity: 0.9;
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+    }
+
+    .foto {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #000000;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: #0056b3;
+      margin-bottom: 5px;
+      position: relative;
+      z-index: 1;
+    }
+
+    p {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .botao {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px;
+      margin: 10px auto;
+      font-weight: bold;
+      border-radius: 42px;
+      color: white;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      max-width: 320px;
+      font-size: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .botao:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+    .icone {
+      font-size: 18px;
+    }
+
+    .whatsapp {
+      background-color: #25D366;
+    }
+
+    .instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+
+    .maps {
+      background-color: #4285F4;
+    }
+
+    .site {
+      background-color: #222;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="imagem-degrade"></div>
+
+    <img src="https://i.postimg.cc/0yBySS2V/Chat-GPT-Image-10-de-jul-de-2025-19-58-44.png" alt="Foto de perfil" class="foto" />
+
+    <h1>@TechMidiaStudio</h1>
+    <p>Criação de links personalizados 💻</p>
+
+    <a href="https://wa.me/5511961475002" class="botao whatsapp">
+      <i class="fab fa-whatsapp icone"></i> WhatsApp - Ryan 
+    </a>
+        <a href="https://wa.me/5511967261259" class="botao whatsapp">
+      <i class="fab fa-whatsapp icone"></i> WhatsApp - Wilker 
+    </a>
+    <a href="https://www.instagram.com/___techmidiastudio/" class="botao instagram">
+      <i class="fab fa-instagram icone"></i> Instagram
+    </a>
+    <a href="https://techmidiastudioportfolio.netlify.app/" class="botao site">
+      <i class="fas fa-globe icone"></i> Portfólio
+    </a>
+  </div>
+</body>
+</html>
